@@ -1,0 +1,16 @@
+﻿<%@ Master Language="C#" %>
+<!doctype html>
+<html lang="es">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PoliMusic Alexis Villareal</title>
+    <link rel="stylesheet" href="Content/styles.css" />
+</head>
+<body>
+    <form id="mainForm" runat="server">
+        <nav><strong>PoliMusic Alexis Villareal</strong><a href="Song.aspx">Song</a></nav>
+        <main><asp:ContentPlaceHolder ID="MainContent" runat="server" /></main>
+    </form>
+</body>
+</html>
