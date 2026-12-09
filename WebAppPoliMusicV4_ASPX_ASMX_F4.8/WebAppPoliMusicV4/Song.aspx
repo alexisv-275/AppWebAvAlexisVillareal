@@ -1,6 +1,12 @@
-﻿<%@ Page Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" CodeBehind="Song.aspx.cs" Inherits="WebAppPoliMusicV4.Song" %>
+﻿<%@ Page Async="true" Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" CodeBehind="Song.aspx.cs" Inherits="WebAppPoliMusicV4.Song" %>
 <asp:Content ID="SongContent" ContentPlaceHolderID="MainContent" runat="server">
     <h1>Canciones</h1>
+        <section>
+        <h2>Catálogo REST + XML</h2>
+        <asp:Label ID="restStatus" runat="server" CssClass="status" role="status" />
+        <div class="table-wrap"><asp:GridView ID="gridViewSongRestXml" runat="server"
+            UseAccessibleHeader="true" GridLines="None" EmptyDataText="No hay canciones registradas." /></div>
+    </section>
     <p>Datos obtenidos del servicio SOAP + XML.</p>
     <asp:Label ID="status" runat="server" CssClass="status" role="status" />
     <section>

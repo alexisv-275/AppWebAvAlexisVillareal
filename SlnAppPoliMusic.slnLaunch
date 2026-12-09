@@ -1,0 +1,19 @@
+[
+  {
+    "Name": "PoliMusic V4 REST + SOAP",
+    "Projects": [
+      {
+        "Path": "WebAppPoliMusicV4_ASPX_ASMX_F4.8\\WebApiPoliMusicRestXMLV4\\WebApiPoliMusicRestXMLV4.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "WebAppPoliMusicV4_ASPX_ASMX_F4.8\\WebServicePoliMusicV4\\WebServicePoliMusicV4.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "WebAppPoliMusicV4_ASPX_ASMX_F4.8\\WebAppPoliMusicV4\\WebAppPoliMusicV4.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

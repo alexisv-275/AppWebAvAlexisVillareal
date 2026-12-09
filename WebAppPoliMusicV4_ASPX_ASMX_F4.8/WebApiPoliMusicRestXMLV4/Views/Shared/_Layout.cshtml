@@ -1,0 +1,21 @@
+﻿<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PoliMusic · API REST</title>
+    <style>
+        body { margin: 0; font: 16px/1.6 "Segoe UI", sans-serif; color: #182d40; background: #f3f6f8; }
+        nav { display: flex; gap: 2rem; padding: 1rem 5vw; background: #183248; }
+        nav a { color: #fff; }
+        main { max-width: 900px; margin: 2rem auto; padding: 0 1rem; }
+        table { border-collapse: collapse; width: 100%; background: white; }
+        th, td { padding: .75rem 1rem; border-bottom: 1px solid #dbe5ec; text-align: left; }
+        th { background: #e8f0f4; }
+    </style>
+</head>
+<body>
+    <nav>@Html.ActionLink("PoliMusic Alexis Villareal", "Index", "Help") <a href="@Url.RouteUrl("Help")">API</a></nav>
+    <main>@RenderBody()</main>
+</body>
+</html>

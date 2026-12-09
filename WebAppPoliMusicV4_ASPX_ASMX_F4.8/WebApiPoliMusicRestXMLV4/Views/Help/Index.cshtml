@@ -1,0 +1,13 @@
+﻿@model IEnumerable<System.Web.Http.Description.ApiDescription>
+@{ Layout = "~/Views/Shared/_Layout.cshtml"; }
+<h1>API de canciones</h1>
+<p>Usa <code>Accept: application/xml</code> para pedir una respuesta XML.</p>
+<table>
+    <thead><tr><th>Método</th><th>Ruta</th></tr></thead>
+    <tbody>
+    @foreach (var operation in Model)
+    {
+        <tr><td>@operation.HttpMethod.Method</td><td><code>/@operation.RelativePath</code></td></tr>
+    }
+    </tbody>
+</table>
